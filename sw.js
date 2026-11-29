@@ -1,6 +1,6 @@
-const V='irtiqa-v84';
-const SHELL=['./','index.html','manifest.webmanifest','favicon.png','icon-192.png','icon-512.png'];
-const EXT=['https://cdnjs.cloudflare.com/ajax/libs/exceljs/4.4.0/exceljs.min.js','https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js','https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap'];
+const V='irtiqa-v86';
+const SHELL=['./','index.html','manifest.webmanifest','favicon.png','icon-192.png','icon-512.png','exceljs.min.js','jszip.min.js'];
+const EXT=['https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap'];
 /* لا تحديث تلقائي: النسخة الجديدة تنتظر حتى يضغط المستخدم زر التحديث */
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(async c=>{
   await c.addAll(SHELL.map(u=>new Request(u,{cache:'reload'})));
