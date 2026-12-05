@@ -1,4 +1,4 @@
-const V='irtiqa-v96';
+const V='irtiqa-v97';
 const SHELL=['./','index.html','manifest.webmanifest','favicon.png','icon-192.png','icon-512.png','exceljs.min.js','jszip.min.js'];
 const EXT=['https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&display=swap'];
 /* لا تحديث تلقائي: النسخة الجديدة تنتظر حتى يضغط المستخدم زر التحديث */
